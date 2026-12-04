@@ -2,6 +2,14 @@
   "generated_at": "2026-12-04T04:15:01Z",
   "probe_origin": "https://workingapi.invalid",
   "results": {
+    "melega-space-public-catalogue": {
+      "status": "not_checked",
+      "checked_at": null,
+      "http_status": null,
+      "cors_probe": "not_checked",
+      "error": null,
+      "content_type": null
+    },
     "open-meteo": {
       "status": "online",
       "checked_at": "2026-11-30T13:36:33Z",

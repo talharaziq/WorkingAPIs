@@ -1,9 +1,9 @@
 {
   "name": "WorkingAPI",
-  "description": "A searchable directory of 151 free and free-tier public APIs, with official documentation, authentication and CORS notes, example requests, and a scheduled endpoint checker.",
+  "description": "A searchable directory of 152 free and free-tier public APIs, with official documentation, authentication and CORS notes, example requests, and a scheduled endpoint checker.",
   "catalog_version": "1.0.0",
   "catalogued_on": "2026-10-27",
-  "count": 151,
+  "count": 152,
   "categories": [
     "Animals",
     "Art & Culture",
@@ -842,6 +842,30 @@
       "check_policy": "Rotating low-volume GET probe; HTTP success is not a full functional test.",
       "response_type": "json",
       "source_checked": null
+    },
+    {
+      "id": "melega-space-public-catalogue",
+      "name": "Melega Space public API catalogue (beta)",
+      "category": "Finance & Crypto",
+      "description": "Machine-readable catalogue of public Web3 discovery and platform-status reads.",
+      "base_url": "https://melega.space",
+      "endpoint": "https://melega.space/api/public/platform/catalogue",
+      "docs": "https://melega.space/developers",
+      "auth": "None",
+      "https": true,
+      "cors": "Yes",
+      "cors_evidence": "An anonymous GET with Origin https://talharaziq.github.io returned HTTP 200 and Access-Control-Allow-Origin: * on 2026-12-03. No browser workflow was exercised.",
+      "rate_limit": "No numeric quota published in the catalogue. The public tier permits reasonable non-commercial polling.",
+      "free_tier": "The listed public beta GET is keyless. Attribute Melega Space with a link to the source. Paid and authenticated routes are outside this entry.",
+      "method": "GET",
+      "headers": {},
+      "notes": "Scope is the catalogue endpoint only.",
+      "example_js": "fetch(\"https://melega.space/api/public/platform/catalogue\")\n  .then((response) => {\n    if (!response.ok) throw new Error(`HTTP ${response.status}`);\n    return response.json();\n  })\n  .then(console.log)\n  .catch(console.error);",
+      "check_url": null,
+      "status_policy": "Initial state remains unverified until a scheduled checker records a result.",
+      "check_policy": "Manual check only. Keep routine monitoring outside this entry.",
+      "response_type": "json",
+      "source_checked": "2026-12-03"
     },
     {
       "id": "coingecko-api",

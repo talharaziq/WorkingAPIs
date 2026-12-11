@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T18:06:44Z",
+  "generated_at": "2026-12-11T19:30:51Z",
   "probe_origin": "https://workingapi.invalid",
   "results": {
     "melega-space-public-catalogue": {
@@ -283,12 +283,12 @@
       "content_type": null
     },
     "world-bank-indicators-api": {
-      "status": "online",
-      "checked_at": "2026-12-06T11:51:34Z",
-      "http_status": 200,
-      "cors_probe": "yes",
-      "error": null,
-      "content_type": "application/json;charset=utf-8"
+      "status": "offline",
+      "checked_at": "2026-12-11T19:30:51Z",
+      "http_status": null,
+      "cors_probe": "unknown",
+      "error": "The read operation timed out",
+      "content_type": null
     },
     "fred-economic-data-api": {
       "status": "needs_auth",
@@ -300,23 +300,23 @@
     },
     "crossref-rest-api": {
       "status": "online",
-      "checked_at": "2026-12-06T11:51:34Z",
+      "checked_at": "2026-12-11T19:30:51Z",
       "http_status": 200,
       "cors_probe": "yes",
       "error": null,
       "content_type": "application/json"
     },
     "europe-pmc": {
-      "status": "online",
-      "checked_at": "2026-12-06T11:51:34Z",
-      "http_status": 200,
-      "cors_probe": "yes",
-      "error": null,
-      "content_type": "application/json;charset=UTF-8"
+      "status": "offline",
+      "checked_at": "2026-12-11T19:30:51Z",
+      "http_status": null,
+      "cors_probe": "unknown",
+      "error": "The read operation timed out",
+      "content_type": null
     },
     "ncbi-pubmed-e-utilities": {
       "status": "online",
-      "checked_at": "2026-12-06T11:51:34Z",
+      "checked_at": "2026-12-11T19:30:51Z",
       "http_status": 200,
       "cors_probe": "yes",
       "error": null,
@@ -340,7 +340,7 @@
     },
     "wikidata-sparql": {
       "status": "online",
-      "checked_at": "2026-12-06T11:51:34Z",
+      "checked_at": "2026-12-11T19:30:51Z",
       "http_status": 200,
       "cors_probe": "yes",
       "error": null,
@@ -348,7 +348,7 @@
     },
     "wikipedia-rest-api": {
       "status": "online",
-      "checked_at": "2026-12-06T11:51:34Z",
+      "checked_at": "2026-12-11T19:30:51Z",
       "http_status": 200,
       "cors_probe": "yes",
       "error": null,
@@ -372,7 +372,7 @@
     },
     "federal-register-api": {
       "status": "online",
-      "checked_at": "2026-12-06T11:51:34Z",
+      "checked_at": "2026-12-11T19:30:51Z",
       "http_status": 200,
       "cors_probe": "yes",
       "error": null,
@@ -380,7 +380,7 @@
     },
     "open-library-search": {
       "status": "online",
-      "checked_at": "2026-12-06T11:51:34Z",
+      "checked_at": "2026-12-11T19:30:51Z",
       "http_status": 200,
       "cors_probe": "yes",
       "error": null,
@@ -388,7 +388,7 @@
     },
     "gutendex": {
       "status": "offline",
-      "checked_at": "2026-12-06T11:51:34Z",
+      "checked_at": "2026-12-11T19:30:52Z",
       "http_status": null,
       "cors_probe": "unknown",
       "error": "The read operation timed out",
@@ -403,16 +403,16 @@
       "content_type": null
     },
     "library-of-congress-api": {
-      "status": "offline",
-      "checked_at": "2026-12-06T11:51:34Z",
-      "http_status": null,
-      "cors_probe": "unknown",
-      "error": "The read operation timed out",
-      "content_type": null
+      "status": "server_error",
+      "checked_at": "2026-12-11T19:30:52Z",
+      "http_status": 525,
+      "cors_probe": "no",
+      "error": "HTTP 525",
+      "content_type": "application/json; charset=utf-8"
     },
     "duckduckgo-instant-answer": {
       "status": "online",
-      "checked_at": "2026-12-06T11:51:34Z",
+      "checked_at": "2026-12-11T19:30:52Z",
       "http_status": 200,
       "cors_probe": "yes",
       "error": null,
@@ -420,7 +420,7 @@
     },
     "datamuse-word-api": {
       "status": "online",
-      "checked_at": "2026-12-06T11:51:34Z",
+      "checked_at": "2026-12-11T19:30:52Z",
       "http_status": 200,
       "cors_probe": "yes",
       "error": null,
@@ -468,7 +468,7 @@
     },
     "npm-registry-api": {
       "status": "online",
-      "checked_at": "2026-12-06T11:51:35Z",
+      "checked_at": "2026-12-11T19:30:52Z",
       "http_status": 200,
       "cors_probe": "yes",
       "error": null,
@@ -476,7 +476,7 @@
     },
     "pypi-json-api": {
       "status": "online",
-      "checked_at": "2026-12-06T11:51:35Z",
+      "checked_at": "2026-12-11T19:30:52Z",
       "http_status": 200,
       "cors_probe": "yes",
       "error": null,
@@ -484,7 +484,7 @@
     },
     "crates-io-api": {
       "status": "online",
-      "checked_at": "2026-12-06T11:51:35Z",
+      "checked_at": "2026-12-11T19:30:52Z",
       "http_status": 200,
       "cors_probe": "yes",
       "error": null,
@@ -492,7 +492,7 @@
     },
     "hacker-news-api": {
       "status": "online",
-      "checked_at": "2026-12-06T11:51:35Z",
+      "checked_at": "2026-12-11T19:30:52Z",
       "http_status": 200,
       "cors_probe": "yes",
       "error": null,
@@ -500,7 +500,7 @@
     },
     "stack-exchange-api": {
       "status": "online",
-      "checked_at": "2026-12-06T11:51:35Z",
+      "checked_at": "2026-12-11T19:30:52Z",
       "http_status": 200,
       "cors_probe": "yes",
       "error": null,
@@ -508,7 +508,7 @@
     },
     "dev-community-api": {
       "status": "online",
-      "checked_at": "2026-12-06T11:51:35Z",
+      "checked_at": "2026-12-11T19:30:52Z",
       "http_status": 200,
       "cors_probe": "yes",
       "error": null,
@@ -516,7 +516,7 @@
     },
     "docker-hub-registry-api": {
       "status": "online",
-      "checked_at": "2026-12-06T11:51:35Z",
+      "checked_at": "2026-12-11T19:30:52Z",
       "http_status": 200,
       "cors_probe": "no",
       "error": null,
@@ -524,7 +524,7 @@
     },
     "codeberg-api": {
       "status": "online",
-      "checked_at": "2026-12-06T11:51:35Z",
+      "checked_at": "2026-12-11T19:30:52Z",
       "http_status": 200,
       "cors_probe": "yes",
       "error": null,
@@ -532,7 +532,7 @@
     },
     "shields-io-endpoint-api": {
       "status": "online",
-      "checked_at": "2026-12-06T11:51:35Z",
+      "checked_at": "2026-12-11T19:30:52Z",
       "http_status": 200,
       "cors_probe": "yes",
       "error": null,
@@ -540,7 +540,7 @@
     },
     "jsonplaceholder": {
       "status": "online",
-      "checked_at": "2026-12-06T11:51:35Z",
+      "checked_at": "2026-12-11T19:30:52Z",
       "http_status": 200,
       "cors_probe": "yes",
       "error": null,
@@ -548,7 +548,7 @@
     },
     "dummyjson": {
       "status": "online",
-      "checked_at": "2026-12-06T11:51:36Z",
+      "checked_at": "2026-12-11T19:30:52Z",
       "http_status": 200,
       "cors_probe": "yes",
       "error": null,
@@ -556,7 +556,7 @@
     },
     "fake-store-api": {
       "status": "online",
-      "checked_at": "2026-12-06T11:51:36Z",
+      "checked_at": "2026-12-11T19:30:53Z",
       "http_status": 200,
       "cors_probe": "yes",
       "error": null,

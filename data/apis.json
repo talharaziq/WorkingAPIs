@@ -1,9 +1,9 @@
 {
   "name": "WorkingAPI",
-  "description": "A searchable directory of 152 free and free-tier public APIs, with official documentation, authentication and CORS notes, example requests, and a scheduled endpoint checker.",
+  "description": "A searchable directory of 153 free and free-tier public APIs, with official documentation, authentication and CORS notes, example requests, and a scheduled endpoint checker.",
   "catalog_version": "1.0.0",
   "catalogued_on": "2026-10-27",
-  "count": 152,
+  "count": 153,
   "categories": [
     "Animals",
     "Art & Culture",
@@ -1167,6 +1167,30 @@
       "check_policy": "Rotating low-volume GET probe; HTTP success is not a full functional test.",
       "response_type": "json",
       "source_checked": null
+    },
+    {
+      "id": "health-vietnam-mcp",
+      "name": "Health Vietnam MCP",
+      "category": "Science & Research",
+      "description": "Zero-auth Streamable HTTP MCP server for 41 clinical calculators and an 8-language evidence-based health reference.",
+      "base_url": "https://healthvietnam.com",
+      "endpoint": "https://healthvietnam.com/mcp",
+      "docs": "https://github.com/healthvietnam/healthvietnam.com/tree/main/mcp",
+      "auth": "None",
+      "https": true,
+      "cors": "Yes",
+      "cors_evidence": "An anonymous GET with Origin https://talharaziq.github.io returned HTTP 200 and Access-Control-Allow-Origin: * on 2026-12-16. No browser workflow was exercised.",
+      "rate_limit": "No numeric quota published in the documentation. Intended for reasonable read-only queries; do not submit identifiable patient health data.",
+      "free_tier": "Free zero-auth Streamable HTTP GET metadata and POST JSON-RPC tool calls (CC BY 4.0 companion skills and markdown directory).",
+      "method": "GET",
+      "headers": {},
+      "notes": "GET returns the JSON server descriptor; POST JSON-RPC (tools/list, tools/call) invokes the 6 read-only medical and clinical calculator tools.",
+      "example_js": "fetch(\"https://healthvietnam.com/mcp\")\n  .then((response) => {\n    if (!response.ok) throw new Error(`HTTP ${response.status}`);\n    return response.json();\n  })\n  .then(console.log)\n  .catch(console.error);",
+      "check_url": "https://healthvietnam.com/mcp",
+      "status_policy": "Initial state remains unverified until a scheduled checker records a result.",
+      "check_policy": "Rotating low-volume GET probe; HTTP success is not a full functional test.",
+      "response_type": "json",
+      "source_checked": "2026-12-16"
     },
     {
       "id": "open-library-search",

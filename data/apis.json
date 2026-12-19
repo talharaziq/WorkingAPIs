@@ -3,7 +3,7 @@
   "description": "A searchable directory of 152 free and free-tier public APIs, with official documentation, authentication and CORS notes, example requests, and a scheduled endpoint checker.",
   "catalog_version": "1.0.0",
   "catalogued_on": "2026-10-27",
-  "count": 152,
+  "count": 153,
   "categories": [
     "Animals",
     "Art & Culture",
@@ -3630,6 +3630,30 @@
       "cors_evidence": "Official OpenAPI declares CORS support; an actual 2026-10-31 HTTP response had Access-Control-Allow-Origin: *. No real browser-origin test was performed, so the catalogue value remains Unknown.",
       "response_type": "json",
       "source_checked": "2026-10-31"
+    },
+    {
+      "id": "opicalc",
+      "name": "OpiCalc Clinical & Drug API",
+      "category": "Science & Research",
+      "description": "Clinical calculator computations, drug reference searches and interaction checks for healthcare software.",
+      "base_url": "https://www.opicalc.com",
+      "endpoint": "https://www.opicalc.com/api/v1/health",
+      "docs": "https://www.opicalc.com/developers/docs",
+      "auth": "API key or bearer token for clinical endpoints; health check is public",
+      "https": true,
+      "cors": "Yes",
+      "rate_limit": "Sandbox 10 requests/minute; see official documentation.",
+      "free_tier": "Developer sandbox 1,000 successful requests/month.",
+      "method": "GET",
+      "headers": {},
+      "notes": "CORS verified on the public health endpoint only.",
+      "example_js": "fetch(\"https://www.opicalc.com/api/v1/health\").then(r => { if (!r.ok) throw new Error(\"HTTP \" + r.status); return r.json(); }).then(console.log).catch(console.error);",
+      "check_url": "https://www.opicalc.com/api/v1/health",
+      "status_policy": "Initial state remains unverified until a scheduled checker records a result.",
+      "check_policy": "Rotating low-volume GET probe; HTTP success is not a full functional test.",
+      "cors_evidence": "Access-Control-Allow-Origin: * on health endpoint",
+      "response_type": "json",
+      "source_checked": "2026-12-19"
     }
   ]
 }

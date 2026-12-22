@@ -1,9 +1,9 @@
 {
   "name": "WorkingAPI",
-  "description": "A searchable directory of 153 free and free-tier public APIs, with official documentation, authentication and CORS notes, example requests, and a scheduled endpoint checker.",
+  "description": "A searchable directory of 154 free and free-tier public APIs, with official documentation, authentication and CORS notes, example requests, and a scheduled endpoint checker.",
   "catalog_version": "1.0.0",
   "catalogued_on": "2026-10-27",
-  "count": 153,
+  "count": 154,
   "categories": [
     "Animals",
     "Art & Culture",
@@ -2303,6 +2303,30 @@
       "cors_evidence": "Provider documentation / community report; needs periodic recheck",
       "response_type": "json",
       "source_checked": null
+    },
+    {
+      "id": "b2b-influencers",
+      "name": "B2B Influencers",
+      "category": "Music & Audio",
+      "description": "Search podcasts by topic or sponsor and retrieve show metadata.",
+      "base_url": "https://b2binfluencer.marketing",
+      "endpoint": "https://b2binfluencer.marketing/api/publications?kind=podcast&limit=2",
+      "docs": "https://b2binfluencer.marketing/for-agents/",
+      "auth": "None",
+      "https": true,
+      "cors": "Yes",
+      "cors_evidence": "Browser fetch from https://talharaziq.github.io returned two podcast records on 2026-12-21.",
+      "rate_limit": "No published daily quota found. The publications endpoint returns up to 50 results per page.",
+      "free_tier": "Free read-only search without registration.",
+      "method": "GET",
+      "headers": {},
+      "notes": "Cite with a link back. No bulk resale. See https://b2binfluencer.marketing/terms/",
+      "example_js": "fetch(\"https://b2binfluencer.marketing/api/publications?kind=podcast&limit=2\")\n  .then(response => {\n    if (!response.ok) throw new Error(\"HTTP \" + response.status);\n    return response.json();\n  })\n  .then(data => console.log(data.results.map(show => show.name)))\n  .catch(console.error);",
+      "check_url": "https://b2binfluencer.marketing/api/publications?kind=podcast&limit=2",
+      "status_policy": "Initial state remains unverified until a scheduled checker records a result.",
+      "check_policy": "Rotating low-volume GET probe. HTTP success is not a full functional test.",
+      "response_type": "json",
+      "source_checked": "2026-12-21"
     },
     {
       "id": "musicbrainz-api",

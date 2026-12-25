@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T10:18:52Z",
+  "generated_at": "2026-12-25T10:28:21Z",
   "probe_origin": "https://workingapi.invalid",
   "results": {
     "melega-space-public-catalogue": {
@@ -12,7 +12,7 @@
     },
     "open-meteo": {
       "status": "online",
-      "checked_at": "2026-12-20T09:20:13Z",
+      "checked_at": "2026-12-25T10:28:22Z",
       "http_status": 200,
       "cors_probe": "yes",
       "error": null,
@@ -20,7 +20,7 @@
     },
     "national-weather-service-api": {
       "status": "online",
-      "checked_at": "2026-12-20T09:20:13Z",
+      "checked_at": "2026-12-25T10:28:22Z",
       "http_status": 200,
       "cors_probe": "yes",
       "error": null,
@@ -28,7 +28,7 @@
     },
     "met-norway-locationforecast": {
       "status": "online",
-      "checked_at": "2026-12-20T09:20:13Z",
+      "checked_at": "2026-12-25T10:28:22Z",
       "http_status": 200,
       "cors_probe": "yes",
       "error": null,
@@ -52,7 +52,7 @@
     },
     "usgs-earthquake-catalog": {
       "status": "online",
-      "checked_at": "2026-12-20T09:20:13Z",
+      "checked_at": "2026-12-25T10:28:22Z",
       "http_status": 200,
       "cors_probe": "yes",
       "error": null,
@@ -60,7 +60,7 @@
     },
     "nasa-image-and-video-library": {
       "status": "online",
-      "checked_at": "2026-12-20T09:20:13Z",
+      "checked_at": "2026-12-25T10:28:22Z",
       "http_status": 200,
       "cors_probe": "yes",
       "error": null,
@@ -68,7 +68,7 @@
     },
     "nasa-eonet": {
       "status": "online",
-      "checked_at": "2026-12-20T09:20:13Z",
+      "checked_at": "2026-12-25T10:28:22Z",
       "http_status": 200,
       "cors_probe": "yes",
       "error": null,
@@ -76,7 +76,7 @@
     },
     "spaceflight-news-api": {
       "status": "online",
-      "checked_at": "2026-12-20T09:20:13Z",
+      "checked_at": "2026-12-25T10:28:22Z",
       "http_status": 200,
       "cors_probe": "yes",
       "error": null,
@@ -100,23 +100,23 @@
     },
     "openstreetmap-nominatim": {
       "status": "online",
-      "checked_at": "2026-12-20T09:20:13Z",
+      "checked_at": "2026-12-25T10:28:22Z",
       "http_status": 200,
       "cors_probe": "yes",
       "error": null,
       "content_type": "application/json; charset=utf-8"
     },
     "overpass-api": {
-      "status": "server_error",
-      "checked_at": "2026-12-20T09:20:13Z",
-      "http_status": 502,
-      "cors_probe": "yes",
-      "error": "HTTP 502",
-      "content_type": "text/plain"
+      "status": "offline",
+      "checked_at": "2026-12-25T10:28:22Z",
+      "http_status": null,
+      "cors_probe": "unknown",
+      "error": "The read operation timed out",
+      "content_type": null
     },
     "osrm-demo-routing": {
       "status": "online",
-      "checked_at": "2026-12-20T09:20:13Z",
+      "checked_at": "2026-12-25T10:28:22Z",
       "http_status": 200,
       "cors_probe": "yes",
       "error": null,
@@ -124,7 +124,7 @@
     },
     "photon-geocoder": {
       "status": "online",
-      "checked_at": "2026-12-20T09:20:13Z",
+      "checked_at": "2026-12-25T10:28:22Z",
       "http_status": 200,
       "cors_probe": "yes",
       "error": null,
@@ -140,7 +140,7 @@
     },
     "zippopotam-us": {
       "status": "online",
-      "checked_at": "2026-12-20T09:20:13Z",
+      "checked_at": "2026-12-25T10:28:22Z",
       "http_status": 200,
       "cors_probe": "yes",
       "error": null,
@@ -148,7 +148,7 @@
     },
     "bigdatacloud-client-side-geolocation": {
       "status": "online",
-      "checked_at": "2026-12-20T09:20:13Z",
+      "checked_at": "2026-12-25T10:28:22Z",
       "http_status": 200,
       "cors_probe": "yes",
       "error": null,
@@ -156,7 +156,7 @@
     },
     "postcodes-io": {
       "status": "online",
-      "checked_at": "2026-12-20T09:20:13Z",
+      "checked_at": "2026-12-25T10:28:22Z",
       "http_status": 200,
       "cors_probe": "yes",
       "error": null,
@@ -172,7 +172,7 @@
     },
     "ipify": {
       "status": "online",
-      "checked_at": "2026-12-20T09:20:14Z",
+      "checked_at": "2026-12-25T10:28:22Z",
       "http_status": 200,
       "cors_probe": "yes",
       "error": null,
@@ -180,7 +180,7 @@
     },
     "ipwho-is": {
       "status": "online",
-      "checked_at": "2026-12-20T09:20:14Z",
+      "checked_at": "2026-12-25T10:28:22Z",
       "http_status": 200,
       "cors_probe": "yes",
       "error": null,
@@ -188,7 +188,7 @@
     },
     "ipapi-co": {
       "status": "online",
-      "checked_at": "2026-12-20T09:20:14Z",
+      "checked_at": "2026-12-25T10:28:22Z",
       "http_status": 200,
       "cors_probe": "yes",
       "error": null,
@@ -212,7 +212,7 @@
     },
     "google-dns-over-https": {
       "status": "online",
-      "checked_at": "2026-12-20T09:20:14Z",
+      "checked_at": "2026-12-25T10:28:22Z",
       "http_status": 200,
       "cors_probe": "yes",
       "error": null,
@@ -220,23 +220,23 @@
     },
     "cloudflare-dns-over-https": {
       "status": "online",
-      "checked_at": "2026-12-20T09:20:14Z",
+      "checked_at": "2026-12-25T10:28:22Z",
       "http_status": 200,
       "cors_probe": "yes",
       "error": null,
       "content_type": "application/dns-json"
     },
     "crt-sh-certificate-search": {
-      "status": "offline",
-      "checked_at": "2026-12-20T09:20:14Z",
-      "http_status": null,
-      "cors_probe": "unknown",
-      "error": "The read operation timed out",
-      "content_type": null
+      "status": "online",
+      "checked_at": "2026-12-25T10:28:22Z",
+      "http_status": 200,
+      "cors_probe": "yes",
+      "error": null,
+      "content_type": "application/json"
     },
     "frankfurter": {
       "status": "online",
-      "checked_at": "2026-12-20T09:20:14Z",
+      "checked_at": "2026-12-25T10:28:22Z",
       "http_status": 200,
       "cors_probe": "yes",
       "error": null,
@@ -244,7 +244,7 @@
     },
     "coinpaprika": {
       "status": "online",
-      "checked_at": "2026-12-20T09:20:14Z",
+      "checked_at": "2026-12-25T10:28:22Z",
       "http_status": 200,
       "cors_probe": "yes",
       "error": null,
@@ -260,7 +260,7 @@
     },
     "kraken-public-market-api": {
       "status": "online",
-      "checked_at": "2026-12-20T09:20:14Z",
+      "checked_at": "2026-12-25T10:28:22Z",
       "http_status": 200,
       "cors_probe": "yes",
       "error": null,
@@ -268,7 +268,7 @@
     },
     "binance-spot-market-data": {
       "status": "http_error",
-      "checked_at": "2026-12-20T09:20:14Z",
+      "checked_at": "2026-12-25T10:28:22Z",
       "http_status": 451,
       "cors_probe": "no",
       "error": "HTTP 451",
@@ -1227,5 +1227,5 @@
       "content_type": "application/json; charset=utf-8"
     }
   },
-  "checked_this_run": 2
+  "checked_this_run": 24
 }

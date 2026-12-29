@@ -1,9 +1,9 @@
 {
   "name": "WorkingAPI",
-  "description": "A searchable directory of 153 free and free-tier public APIs, with official documentation, authentication and CORS notes, example requests, and a scheduled endpoint checker.",
+  "description": "A searchable directory of 154 free and free-tier public APIs, with official documentation, authentication and CORS notes, example requests, and a scheduled endpoint checker.",
   "catalog_version": "1.0.0",
   "catalogued_on": "2026-10-27",
-  "count": 153,
+  "count": 154,
   "categories": [
     "Animals",
     "Art & Culture",
@@ -3654,6 +3654,34 @@
       "cors_evidence": "Official OpenAPI declares CORS support; an actual 2026-10-31 HTTP response had Access-Control-Allow-Origin: *. No real browser-origin test was performed, so the catalogue value remains Unknown.",
       "response_type": "json",
       "source_checked": "2026-10-31"
+    },
+    {
+      "id": "muart-api",
+      "name": "Muart API",
+      "category": "Images & Design",
+      "description": "Unified multimodal media API gateway for image, video and audio generation across 25 curated models, with a remote MCP server.",
+      "base_url": "https://muart.ai",
+      "endpoint": "https://muart.ai/v1/generations",
+      "docs": "https://muart.ai/docs",
+      "auth": "API key (Authorization header)",
+      "https": true,
+      "cors": "Unknown",
+      "cors_evidence": "Not browser-tested. The API requires a Bearer key; an unauthenticated GET to https://muart.ai/v1/models returned HTTP 401 JSON on 2026-12-29.",
+      "rate_limit": "No fixed numeric quota is published. Each account has a cap on unfinished tasks that rises as more credits are purchased (HTTP 429 account_limit), plus a per-minute request window (HTTP 429 rate_limited); see https://muart.ai/skill-refs/errors.md.",
+      "free_tier": "New accounts get 10 free credits after email verification with no credit card; credits never expire and failed tasks are billed at $0. Paid usage is one-time prepaid credit packs from $5 (100 credits = $1), with no subscription.",
+      "method": "POST",
+      "headers": {
+        "Authorization": "Bearer YOUR_MUART_API_KEY",
+        "Content-Type": "application/json",
+        "Idempotency-Key": "YOUR-IDEMPOTENCY-KEY"
+      },
+      "notes": "Generations are asynchronous: POST returns HTTP 202 with a task id, then poll GET /v1/tasks/{id} or receive signed HMAC-SHA256 webhooks. Choose a model and mode from GET /v1/models and read prices from GET /v1/prices; failed tasks are billed at $0. Replace YOUR_MUART_API_KEY with a server-side key and use an 8-128 character Idempotency-Key for each unique request.",
+      "example_js": "fetch(\"https://muart.ai/v1/generations\", {\n  method: \"POST\",\n  headers: {\n    \"Authorization\": \"Bearer YOUR_MUART_API_KEY\",\n    \"Content-Type\": \"application/json\",\n    \"Idempotency-Key\": \"demo-\" + Date.now()\n  },\n  body: JSON.stringify({\n    model: \"gpt-image-2\",\n    mode: \"text-to-image\",\n    prompt: \"A ceramic coffee cup on a wooden desk in soft morning light\",\n    aspect_ratio: \"1:1\"\n  })\n})\n  .then((response) => {\n    if (!response.ok) throw new Error(`HTTP ${response.status}`);\n    return response.json();\n  })\n  .then((task) => console.log(task.id, task.status))\n  .catch(console.error);",
+      "check_url": null,
+      "status_policy": "Initial state remains unverified until a scheduled checker records a result.",
+      "check_policy": "Manual check: Bearer-authenticated POST generation using paid credits; no safe anonymous GET probe.",
+      "response_type": "json",
+      "source_checked": "2026-12-29"
     }
   ]
 }

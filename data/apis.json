@@ -1,9 +1,9 @@
 {
   "name": "WorkingAPI",
-  "description": "A searchable directory of 153 free and free-tier public APIs, with official documentation, authentication and CORS notes, example requests, and a scheduled endpoint checker.",
+  "description": "A searchable directory of 154 free and free-tier public APIs, with official documentation, authentication and CORS notes, example requests, and a scheduled endpoint checker.",
   "catalog_version": "1.0.0",
   "catalogued_on": "2026-10-27",
-  "count": 153,
+  "count": 154,
   "categories": [
     "Animals",
     "Art & Culture",
@@ -3654,6 +3654,30 @@
       "cors_evidence": "Official OpenAPI declares CORS support; an actual 2026-10-31 HTTP response had Access-Control-Allow-Origin: *. No real browser-origin test was performed, so the catalogue value remains Unknown.",
       "response_type": "json",
       "source_checked": "2026-10-31"
+    },
+    {
+      "id": "korea-public-events",
+      "name": "Korea Public Events",
+      "category": "Government & Open Data",
+      "description": "Daily-updated JSON catalogue of Korean public institution giveaway events with deadlines, official links, and practical guides; no API key required.",
+      "base_url": "https://maldives7700-commits.github.io",
+      "endpoint": "https://maldives7700-commits.github.io/api/v1/events.json",
+      "docs": "https://maldives7700-commits.github.io/llms.txt",
+      "auth": "None",
+      "https": true,
+      "cors": "Yes",
+      "rate_limit": "No numerical quota is published for the static JSON files hosted on GitHub Pages.",
+      "free_tier": "Free static JSON with no API key or account; updated daily (KST).",
+      "method": "GET",
+      "headers": {},
+      "notes": "OpenAPI 3.1 description at https://maldives7700-commits.github.io/openapi.json (9 GET endpoints under /api/v1/) and llms.txt at /llms.txt; checked 2026-12-29. No production SLA is implied.",
+      "example_js": "fetch(\"https://maldives7700-commits.github.io/api/v1/events.json\")\n  .then((response) => {\n    if (!response.ok) throw new Error(`HTTP ${response.status}`);\n    return response.json();\n  })\n  .then(console.log)\n  .catch(console.error);",
+      "check_url": "https://maldives7700-commits.github.io/api/v1/index.json",
+      "status_policy": "Initial state remains unverified until a scheduled checker records a result.",
+      "check_policy": "Rotating low-volume GET probe; HTTP success is not a full functional test.",
+      "cors_evidence": "Access-Control-Allow-Origin: * on /api/v1/index.json, checked 2026-12-29.",
+      "response_type": "json",
+      "source_checked": "2026-12-29"
     }
   ]
 }

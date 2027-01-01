@@ -1,9 +1,9 @@
 {
   "name": "WorkingAPI",
-  "description": "A searchable directory of 153 free and free-tier public APIs, with official documentation, authentication and CORS notes, example requests, and a scheduled endpoint checker.",
+  "description": "A searchable directory of 154 free and free-tier public APIs, with official documentation, authentication and CORS notes, example requests, and a scheduled endpoint checker.",
   "catalog_version": "1.0.0",
   "catalogued_on": "2026-10-27",
-  "count": 153,
+  "count": 154,
   "categories": [
     "Animals",
     "Art & Culture",
@@ -59,6 +59,30 @@
     }
   ],
   "apis": [
+    {
+      "id": "bitpont-earn",
+      "name": "Bitpont Earn",
+      "category": "Finance & Crypto",
+      "description": "Browse lending and yield markets across networks. Check the response freshness before comparing rates.",
+      "base_url": "https://www.bitpont.com/api/v1",
+      "endpoint": "https://www.bitpont.com/api/v1/read/earn.opportunities",
+      "docs": "https://www.bitpont.com/developers/free-access/",
+      "auth": "None",
+      "https": true,
+      "cors": "Unknown",
+      "rate_limit": "Standard public access uses request units. See https://www.bitpont.com/api/v1/access-policy for current per-IP and shared limits.",
+      "free_tier": "Public reads without registration. Product and network fees can apply to transactions.",
+      "method": "GET",
+      "headers": {},
+      "notes": "A successful response may contain stale observations. Check state and observedAt. Browse markets at https://www.bitpont.com/earn/.",
+      "example_js": "fetch(\"https://www.bitpont.com/api/v1/read/earn.opportunities\")\n  .then(response => {\n    if (!response.ok) throw new Error(`HTTP ${response.status}`);\n    return response.json();\n  })\n  .then(({ state, observedAt, data }) => console.log(state, observedAt, data.rows.length))\n  .catch(console.error);",
+      "check_url": "https://www.bitpont.com/api/v1/read/earn.opportunities",
+      "status_policy": "Initial state remains unverified until a scheduled checker records a result.",
+      "check_policy": "Rotating low-volume GET probe; HTTP success is not a full functional test.",
+      "cors_evidence": "Anonymous GET verified outside a browser. Browser CORS not tested.",
+      "response_type": "json",
+      "source_checked": "2026-12-25"
+    },
     {
       "id": "open-meteo",
       "name": "Open-Meteo",

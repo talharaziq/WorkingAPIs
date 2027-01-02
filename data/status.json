@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T11:01:03Z",
+  "generated_at": "2027-01-02T10:19:51Z",
   "probe_origin": "https://workingapi.invalid",
   "results": {
     "melega-space-public-catalogue": {
@@ -844,7 +844,7 @@
     },
     "open-food-facts": {
       "status": "online",
-      "checked_at": "2026-12-28T11:26:37Z",
+      "checked_at": "2027-01-02T10:19:51Z",
       "http_status": 200,
       "cors_probe": "yes",
       "error": null,
@@ -852,7 +852,7 @@
     },
     "themealdb": {
       "status": "online",
-      "checked_at": "2026-12-28T11:26:37Z",
+      "checked_at": "2027-01-02T10:19:51Z",
       "http_status": 200,
       "cors_probe": "yes",
       "error": null,
@@ -860,7 +860,7 @@
     },
     "thecocktaildb": {
       "status": "online",
-      "checked_at": "2026-12-28T11:26:37Z",
+      "checked_at": "2027-01-02T10:19:51Z",
       "http_status": 200,
       "cors_probe": "yes",
       "error": null,
@@ -868,7 +868,7 @@
     },
     "fruityvice": {
       "status": "online",
-      "checked_at": "2026-12-28T11:26:37Z",
+      "checked_at": "2027-01-02T10:19:51Z",
       "http_status": 200,
       "cors_probe": "no",
       "error": null,
@@ -892,7 +892,7 @@
     },
     "dog-ceo": {
       "status": "online",
-      "checked_at": "2026-12-28T11:26:37Z",
+      "checked_at": "2027-01-02T10:19:51Z",
       "http_status": 200,
       "cors_probe": "yes",
       "error": null,
@@ -900,7 +900,7 @@
     },
     "cat-facts": {
       "status": "online",
-      "checked_at": "2026-12-28T11:26:37Z",
+      "checked_at": "2027-01-02T10:19:51Z",
       "http_status": 200,
       "cors_probe": "yes",
       "error": null,
@@ -908,7 +908,7 @@
     },
     "random-dog": {
       "status": "online",
-      "checked_at": "2026-12-28T11:26:37Z",
+      "checked_at": "2027-01-02T10:19:51Z",
       "http_status": 200,
       "cors_probe": "yes",
       "error": null,
@@ -916,7 +916,7 @@
     },
     "randomfox": {
       "status": "online",
-      "checked_at": "2026-12-28T11:26:37Z",
+      "checked_at": "2027-01-02T10:19:51Z",
       "http_status": 200,
       "cors_probe": "yes",
       "error": null,
@@ -932,7 +932,7 @@
     },
     "openligadb": {
       "status": "online",
-      "checked_at": "2026-12-28T11:26:37Z",
+      "checked_at": "2027-01-02T10:19:51Z",
       "http_status": 200,
       "cors_probe": "yes",
       "error": null,
@@ -964,7 +964,7 @@
     },
     "nager-date-public-holidays": {
       "status": "online",
-      "checked_at": "2026-12-28T11:26:38Z",
+      "checked_at": "2027-01-02T10:19:51Z",
       "http_status": 200,
       "cors_probe": "yes",
       "error": null,
@@ -972,7 +972,7 @@
     },
     "sunrise-sunset-org": {
       "status": "online",
-      "checked_at": "2026-12-28T11:26:38Z",
+      "checked_at": "2027-01-02T10:19:51Z",
       "http_status": 200,
       "cors_probe": "yes",
       "error": null,
@@ -980,19 +980,19 @@
     },
     "where-the-iss-at": {
       "status": "online",
-      "checked_at": "2026-12-28T11:26:38Z",
+      "checked_at": "2027-01-02T10:19:51Z",
       "http_status": 200,
       "cors_probe": "yes",
       "error": null,
       "content_type": "application/json"
     },
     "timeapi-io": {
-      "status": "server_error",
-      "checked_at": "2026-12-28T11:26:38Z",
-      "http_status": 502,
-      "cors_probe": "no",
-      "error": "HTTP 502",
-      "content_type": "text/html"
+      "status": "online",
+      "checked_at": "2027-01-02T10:19:51Z",
+      "http_status": 200,
+      "cors_probe": "yes",
+      "error": null,
+      "content_type": "application/json; charset=utf-8"
     },
     "calendarific": {
       "status": "needs_auth",
@@ -1004,7 +1004,7 @@
     },
     "mbta-v3-api": {
       "status": "online",
-      "checked_at": "2026-12-28T11:26:38Z",
+      "checked_at": "2027-01-02T10:19:51Z",
       "http_status": 200,
       "cors_probe": "yes",
       "error": null,
@@ -1028,7 +1028,7 @@
     },
     "transport-rest": {
       "status": "offline",
-      "checked_at": "2026-12-28T11:26:38Z",
+      "checked_at": "2027-01-02T10:19:51Z",
       "http_status": null,
       "cors_probe": "unknown",
       "error": "[Errno -2] Name or service not known",
@@ -1036,7 +1036,7 @@
     },
     "citybikes-api": {
       "status": "online",
-      "checked_at": "2026-12-28T11:26:38Z",
+      "checked_at": "2027-01-02T10:19:51Z",
       "http_status": 200,
       "cors_probe": "yes",
       "error": null,
@@ -1044,7 +1044,7 @@
     },
     "languagetool-public-api": {
       "status": "online",
-      "checked_at": "2026-12-28T11:26:38Z",
+      "checked_at": "2027-01-02T10:19:52Z",
       "http_status": 200,
       "cors_probe": "yes",
       "error": null,
@@ -1060,7 +1060,7 @@
     },
     "gbif-species-api": {
       "status": "online",
-      "checked_at": "2026-12-28T11:26:38Z",
+      "checked_at": "2027-01-02T10:19:52Z",
       "http_status": 200,
       "cors_probe": "yes",
       "error": null,
@@ -1068,7 +1068,7 @@
     },
     "data-usa-api": {
       "status": "http_error",
-      "checked_at": "2026-12-28T11:26:38Z",
+      "checked_at": "2027-01-02T10:19:52Z",
       "http_status": 400,
       "cors_probe": "yes",
       "error": "HTTP 400",
@@ -1076,7 +1076,7 @@
     },
     "advice-slip-api": {
       "status": "online",
-      "checked_at": "2026-12-28T11:26:39Z",
+      "checked_at": "2027-01-02T10:19:52Z",
       "http_status": 200,
       "cors_probe": "yes",
       "error": null,
@@ -1084,7 +1084,7 @@
     },
     "wikimedia-pageviews-api": {
       "status": "online",
-      "checked_at": "2026-12-28T11:26:39Z",
+      "checked_at": "2027-01-02T10:19:52Z",
       "http_status": 200,
       "cors_probe": "yes",
       "error": null,
@@ -1092,7 +1092,7 @@
     },
     "the-numbers-api": {
       "status": "offline",
-      "checked_at": "2026-12-28T11:26:39Z",
+      "checked_at": "2027-01-02T10:19:52Z",
       "http_status": null,
       "cors_probe": "unknown",
       "error": "timed out",
@@ -1148,7 +1148,7 @@
     },
     "wikimedia-commons-api": {
       "status": "online",
-      "checked_at": "2026-12-28T11:26:39Z",
+      "checked_at": "2027-01-02T10:19:52Z",
       "http_status": 200,
       "cors_probe": "yes",
       "error": null,
@@ -1156,7 +1156,7 @@
     },
     "data-europa-eu-api": {
       "status": "online",
-      "checked_at": "2026-12-28T11:26:39Z",
+      "checked_at": "2027-01-02T10:19:52Z",
       "http_status": 200,
       "cors_probe": "yes",
       "error": null,
